@@ -1,0 +1,700 @@
+2026-06-22 15:58:35,963 - ERROR - Error: 'speech_recognition' module not found.
+2026-06-22 15:58:36,438 - INFO - Offline pyttsx3 engine initialized.
+INFO:     Started server process [48089]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+ChromaDB package not available. Initializing pure Python fallback DB.
+🚀 Initializing RAYA AI database …
+✅ RAYA AI backend ready.
+INFO:     127.0.0.1:53043 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53047 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53047 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53047 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53047 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53047 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53055 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+g4f is up-to-date (version 7.6.6).
+INFO:     127.0.0.1:53055 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53055 - "OPTIONS /api/chat/conversations/29ea5335-0787-497f-922f-0d4f414f62d8/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53055 - "GET /api/chat/conversations/29ea5335-0787-497f-922f-0d4f414f62d8/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53055 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53071 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53073 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53075 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53080 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53084 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53086 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53091 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53097 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53099 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53099 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53099 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53099 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53099 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53107 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53123 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53109 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53109 - "OPTIONS /api/chat/conversations/33624fc5-77a8-4027-8afe-7a3e7bb2a9dd/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53123 - "GET /api/chat/conversations/33624fc5-77a8-4027-8afe-7a3e7bb2a9dd/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53126 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53128 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53134 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53140 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53142 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53144 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53147 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53149 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53158 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53162 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53165 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53168 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53168 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53168 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53168 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53168 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53176 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53178 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53178 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53178 - "OPTIONS /api/chat/conversations/56ecf913-4186-402e-a6d9-31c6b02110ce/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53178 - "GET /api/chat/conversations/56ecf913-4186-402e-a6d9-31c6b02110ce/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53178 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53184 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53187 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53189 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53194 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53196 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53200 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53202 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53214 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53206 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53216 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53218 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53218 - "OPTIONS /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53218 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53218 - "OPTIONS /api/chat/conversations/f2a9c524-f259-49b4-b2cb-5f01c0c2acd0/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53220 - "GET /api/chat/conversations/f2a9c524-f259-49b4-b2cb-5f01c0c2acd0/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53220 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53233 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53235 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53237 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53239 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53241 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53254 - "OPTIONS /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53254 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53249 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53249 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53256 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53258 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53260 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53262 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53264 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53266 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53268 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53270 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53272 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53298 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53307 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53307 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53307 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53307 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53309 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53311 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53313 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53313 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53313 - "OPTIONS /api/chat/conversations/a25b31ae-f823-483a-83a9-cd2ed667d108/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53313 - "GET /api/chat/conversations/a25b31ae-f823-483a-83a9-cd2ed667d108/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53313 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53318 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53326 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53326 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53326 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53332 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53334 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53336 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53338 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53340 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53342 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53344 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53346 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53348 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53350 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53356 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53366 - "OPTIONS /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53366 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53368 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53382 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53384 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53384 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53392 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53384 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53384 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53384 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53384 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53394 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53394 - "OPTIONS /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53396 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53394 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53394 - "OPTIONS /api/chat/conversations/2942a4ed-8824-4251-898e-2272d55ab939/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53396 - "GET /api/chat/conversations/2942a4ed-8824-4251-898e-2272d55ab939/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53411 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53413 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53415 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53415 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53417 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53419 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53421 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53425 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53432 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53434 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53436 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53438 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53440 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53453 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53455 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53457 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53465 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53465 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53465 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53465 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53473 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53482 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53484 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53486 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53486 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53486 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53486 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53486 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53497 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53497 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53497 - "OPTIONS /api/chat/conversations/721b1cfc-6430-4127-bdd5-12553d0b5848/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53497 - "GET /api/chat/conversations/721b1cfc-6430-4127-bdd5-12553d0b5848/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53499 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53502 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53504 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53506 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53506 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53508 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53511 - "OPTIONS /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53511 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53513 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53515 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53517 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53519 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53521 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53536 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53544 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53544 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53544 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53544 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53546 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53548 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53550 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53550 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53550 - "OPTIONS /api/chat/conversations/91f6ff4a-5097-4dd2-aac4-d91e9e8d4953/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53550 - "GET /api/chat/conversations/91f6ff4a-5097-4dd2-aac4-d91e9e8d4953/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53550 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53556 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53560 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53562 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53569 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53572 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53574 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53576 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53578 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53581 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53597 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53606 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53606 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53615 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53606 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53606 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53606 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53606 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53617 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53619 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53619 - "OPTIONS /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53619 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53619 - "OPTIONS /api/chat/conversations/15543efa-e11e-499f-b29b-50bddae670f2/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53621 - "GET /api/chat/conversations/15543efa-e11e-499f-b29b-50bddae670f2/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53632 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53635 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53643 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53637 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53645 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53647 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53649 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53651 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53653 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53655 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53657 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53660 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53663 - "OPTIONS /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53663 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53665 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53675 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53677 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53680 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53682 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53684 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53686 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53688 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53690 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53692 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53694 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53700 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53705 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53707 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53707 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53709 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53711 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53713 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53715 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53717 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53717 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53717 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53725 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53727 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53727 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53729 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53731 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53733 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53735 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53737 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53739 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53741 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53756 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53743 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53761 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53763 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53765 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53767 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53769 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53771 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53773 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53773 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53779 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53781 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53784 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53793 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53799 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53802 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53804 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53806 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53811 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53813 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53815 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53817 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53819 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53830 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53832 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53830 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53830 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53830 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53830 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53840 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53844 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53847 - "OPTIONS /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53847 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53849 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53851 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53853 - "OPTIONS /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53855 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53853 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53853 - "OPTIONS /api/chat/conversations/da424b20-a5fc-4e7b-b64f-07fa9ba5630f/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53855 - "GET /api/chat/conversations/da424b20-a5fc-4e7b-b64f-07fa9ba5630f/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53868 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53870 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53872 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53874 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53876 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53878 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53882 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53889 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53891 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53893 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53895 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53897 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53905 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53905 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53905 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53905 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53908 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53910 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53912 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53914 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53919 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53921 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53923 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53936 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53936 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53936 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53936 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53940 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53942 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53945 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53947 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53949 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53951 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53953 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53955 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53957 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53961 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53969 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53978 - "OPTIONS /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53978 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53980 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53982 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53984 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53986 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54010 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54014 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54014 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54023 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54014 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54014 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54014 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54014 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54025 - "OPTIONS /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54025 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54025 - "OPTIONS /api/chat/conversations/4d8f3bd7-2e9b-4411-88fd-4586137872dd/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54027 - "GET /api/chat/conversations/4d8f3bd7-2e9b-4411-88fd-4586137872dd/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54027 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54029 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54031 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54033 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54033 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54046 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54048 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54050 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54053 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54055 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54057 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54059 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54062 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54064 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54067 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54075 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54080 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54082 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54084 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54086 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54088 - "OPTIONS /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54088 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54093 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54095 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54097 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54106 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54108 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54110 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54113 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54115 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54129 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54141 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54143 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54141 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54141 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54141 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54141 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54145 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54148 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54150 - "OPTIONS /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54150 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54152 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54154 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54156 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54158 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54160 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54162 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54164 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54166 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54168 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54170 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54172 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54174 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54177 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54179 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54193 - "OPTIONS /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54193 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54193 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54195 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54195 - "OPTIONS /api/chat/send HTTP/1.1" 200 OK
+2026-06-22 21:08:53,372 - INFO - response: https://grokipedia.com/api/typeahead?query=what+is+yor+date+of+birth&limit=1 200
+2026-06-22 21:08:53,372 - INFO - response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=what%20is%20yor%20date%20of%20birth 200
+2026-06-22 21:08:54,561 - INFO - response: https://www.google.com/search?q=what+is+yor+date+of+birth&filter=1&start=0&hl=en-US&lr=lang_en&cr=countryUS 200
+INFO:     127.0.0.1:54201 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54195 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54195 - "OPTIONS /api/chat/conversations/64412aba-3834-4389-9f60-f0d6d82163d2/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54201 - "GET /api/chat/conversations/64412aba-3834-4389-9f60-f0d6d82163d2/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54217 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54219 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54221 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54223 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54231 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54225 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54233 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54235 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54237 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54240 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54242 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54244 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54246 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54248 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54250 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54252 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54254 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54264 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54268 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54276 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54283 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54287 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54293 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54300 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54302 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54304 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54319 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54306 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54324 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54326 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54328 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54330 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54332 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54336 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54338 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54340 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54342 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54344 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54346 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54348 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54350 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54355 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54357 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54363 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54371 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54372 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54371 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54371 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54371 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54372 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54374 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54380 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54376 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54376 - "OPTIONS /api/chat/conversations/deb55eb2-b3ff-42d2-96fa-0eab32c177d5/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54376 - "GET /api/chat/conversations/deb55eb2-b3ff-42d2-96fa-0eab32c177d5/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54376 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54394 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54398 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54404 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54406 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+G4F free LLM failed: 
+INFO:     127.0.0.1:54398 - "POST /api/chat/send HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/uvicorn/protocols/http/h11_impl.py", line 415, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/uvicorn/middleware/proxy_headers.py", line 62, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fastapi/applications.py", line 1163, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/starlette/applications.py", line 90, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/starlette/middleware/cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/starlette/middleware/cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/starlette/routing.py", line 660, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fastapi/routing.py", line 2531, in app
+    await route.handle(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fastapi/routing.py", line 1700, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fastapi/routing.py", line 2586, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fastapi/routing.py", line 1720, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fastapi/routing.py", line 1239, in handle
+    await app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fastapi/routing.py", line 150, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fastapi/routing.py", line 136, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fastapi/routing.py", line 690, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/fastapi/routing.py", line 346, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/anyio/to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/site-packages/anyio/_backends/_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+  File "/Users/pawarbajrang/RAYA/backend/api/chat.py", line 76, in send_message
+    ai_response = orchestrator.process_message(
+        db=db,
+    ...<2 lines>...
+        text=req.message,
+    )
+  File "/Users/pawarbajrang/RAYA/backend/agents/orchestrator.py", line 289, in process_message
+    text: str,
+           ^^^
+  File "/Users/pawarbajrang/RAYA/backend/agents/orchestrator.py", line 293, in cleanup_response
+AttributeError: 'NoneType' object has no attribute 'split'
+INFO:     127.0.0.1:54415 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54434 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54418 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54449 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54418 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54451 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54457 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54451 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54459 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54461 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54464 - "OPTIONS /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54464 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54466 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54468 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54470 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54472 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54474 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54476 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54478 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54495 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54499 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54507 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54524 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54524 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54524 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54524 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54528 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54530 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54532 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54532 - "OPTIONS /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54534 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54532 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54532 - "OPTIONS /api/chat/conversations/d1ff224e-633e-40b3-8e97-a156fa9a3dbc/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54532 - "GET /api/chat/conversations/d1ff224e-633e-40b3-8e97-a156fa9a3dbc/messages HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54532 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54561 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54548 - "POST /api/chat/send HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54563 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54565 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54567 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54569 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54571 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54573 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54575 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54577 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54586 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54588 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54590 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54592 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54594 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54596 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54598 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54600 - "OPTIONS /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54600 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54602 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54604 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54606 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54608 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54610 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54612 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54614 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54616 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54618 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54620 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54622 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54625 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54627 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54629 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54631 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54633 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54645 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54649 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54651 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54659 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54661 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54706 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54708 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54711 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54713 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54716 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54719 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54722 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54727 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54729 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54738 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54740 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54742 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54744 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54746 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54749 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54758 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54760 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54770 - "OPTIONS /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54770 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54772 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54775 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54777 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54780 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54782 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54784 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54786 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54788 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54790 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54792 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54797 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54799 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54801 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54803 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54805 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54807 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54816 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54827 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54837 - "GET /api/chat/conversations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54846 - "GET /api/chat/conversations HTTP/1.1" 200 OK
